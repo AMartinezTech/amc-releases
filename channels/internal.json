@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "product": "AMC_ERP",
+  "channel": "internal",
+  "publishedAt": "2026-12-25T13:14:53.6485974-04:00",
+  "app": {
+    "version": "1.1.0",
+    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.1.0/amc-erp-1.1.0.zip",
+    "sha256": "ce386da6e351751b856b7e2ec9e06dd5c4453ff7f2f296d07b3b555747d86cfd",
+    "size": 108144054,
+    "entryPoint": "AMartinezTech.ERP.Admin.Presentation.exe",
+    "notes": "## Novedades\r\n- El ERP avisa cuando hay una versi\u00F3n nueva y se actualiza desde el mismo aviso, sin buscar el instalador.\r\n- Despu\u00E9s de actualizar se muestra esta pantalla con lo que cambi\u00F3. Se puede volver a abrir con el bot\u00F3n Novedades.\r\n\r\n## Mejoras\r\n- La descarga se hace mientras se sigue trabajando. El ERP solo se cierra durante la instalaci\u00F3n.\r\n- Si una actualizaci\u00F3n falla, se puede reintentar o seguir con la versi\u00F3n que ya estaba instalada."
+  },
+  "setup": {
+    "version": "1.1.0",
+    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.1.0/AMC.Setup.exe",
+    "sha256": "c74997954de869fd61cb060499a1870f6d7d32820da37191e46e9a87979475c7",
+    "size": 64911198,
+    "entryPoint": "AMC.Setup.exe",
+    "sourceId": "11.0.101-5eaf65ae09a1-eb286c30d31c"
+  }
+}
