@@ -1,0 +1,4 @@
+# Los manifiestos se firman sobre sus bytes exactos: Git no debe cambiar saltos de línea.
+channels/* -text
+*.json -text
+*.sig -text
