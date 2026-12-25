@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "product": "AMC_ERP",
   "channel": "internal",
-  "publishedAt": "2026-12-25T13:31:02.1905678-04:00",
+  "publishedAt": "2026-12-25T15:09:34.3167224-04:00",
   "app": {
-    "version": "1.1.1",
-    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.1.1/amc-erp-1.1.1.zip",
-    "sha256": "23b8e2a678c0ea965cc794bd239d38e2c4b7598e754674dade74a20b2d1f9ebe",
-    "size": 108147163,
+    "version": "1.2.0",
+    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.2.0/amc-erp-1.2.0.zip",
+    "sha256": "e966983e559df451e9290f73d463f08cd2a97ad87353eb8ab79a67494e9a3c12",
+    "size": 108156489,
     "entryPoint": "AMartinezTech.ERP.Admin.Presentation.exe",
-    "notes": "## Mejoras\r\n- Verificaci\u00F3n del proceso de actualizaci\u00F3n. No cambia ninguna funci\u00F3n del ERP."
+    "notes": "## Novedades\r\n- Al iniciar sesi\u00F3n ya no se elige la sucursal antes de entrar. El ERP muestra solo las sucursales asignadas al usuario, y si tiene una sola entra directo.\r\n\r\n## Mejoras\r\n- La barra de la ventana muestra el nombre de la empresa y la versi\u00F3n del ERP.\r\n- El login avisa cuando el usuario no tiene ninguna sucursal asignada."
   },
   "setup": {
-    "version": "1.1.1",
-    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.1.1/AMC.Setup.exe",
+    "version": "1.2.0",
+    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.2.0/AMC.Setup.exe",
     "sha256": "c74997954de869fd61cb060499a1870f6d7d32820da37191e46e9a87979475c7",
     "size": 64911198,
     "entryPoint": "AMC.Setup.exe",
