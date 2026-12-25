@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "product": "AMC_ERP",
+  "channel": "pilot",
+  "publishedAt": "2026-12-25T11:42:19.3093833-04:00",
+  "app": {
+    "version": "1.0.0",
+    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.0.0/amc-erp-1.0.0.zip",
+    "sha256": "8c1ad7395c4bb7c582db24134b248cc0e19e5bdb606cf9edc73238dc2f41ee52",
+    "size": 108115933,
+    "entryPoint": "AMartinezTech.ERP.Admin.Presentation.exe",
+    "notes": "Primera versi\u00F3n de AMC ERP.\r\n\r\n## Financiamiento\r\n- Clientes con sus contactos y garantes.\r\n- Hojas de venta y creaci\u00F3n de contratos de financiamiento.\r\n- Cobros y pagos, con pagos pendientes de caja y de banco.\r\n- Notas de cr\u00E9dito y de d\u00E9bito.\r\n- Pr\u00F3ximas cuotas, incautaciones y tablero de resumen.\r\n- Migraci\u00F3n y verificaci\u00F3n de contratos existentes.\r\n\r\n## Seguridad\r\n- Usuarios y asignaci\u00F3n de roles.\r\n- Permisos por rol para controlar qu\u00E9 puede ver y hacer cada usuario.\r\n\r\n## Inventario\r\n- Precios del cat\u00E1logo de veh\u00EDculos.\r\n- Conteos f\u00EDsicos de unidades con su detalle.\r\n"
+  }
+}
