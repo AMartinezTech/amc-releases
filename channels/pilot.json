@@ -2,13 +2,21 @@
   "schemaVersion": 1,
   "product": "AMC_ERP",
   "channel": "pilot",
-  "publishedAt": "2026-12-25T11:42:19.3093833-04:00",
+  "publishedAt": "2026-12-28T08:56:58.6634388-04:00",
   "app": {
-    "version": "1.0.0",
-    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.0.0/amc-erp-1.0.0.zip",
-    "sha256": "8c1ad7395c4bb7c582db24134b248cc0e19e5bdb606cf9edc73238dc2f41ee52",
-    "size": 108115933,
+    "version": "1.3.0",
+    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.3.0/amc-erp-1.3.0.zip",
+    "sha256": "de4169688056f7a8d1830476e16f429cabe764f1894dcf8360d6bd21cb203a44",
+    "size": 109513355,
     "entryPoint": "AMartinezTech.ERP.Admin.Presentation.exe",
-    "notes": "Primera versi\u00F3n de AMC ERP.\r\n\r\n## Financiamiento\r\n- Clientes con sus contactos y garantes.\r\n- Hojas de venta y creaci\u00F3n de contratos de financiamiento.\r\n- Cobros y pagos, con pagos pendientes de caja y de banco.\r\n- Notas de cr\u00E9dito y de d\u00E9bito.\r\n- Pr\u00F3ximas cuotas, incautaciones y tablero de resumen.\r\n- Migraci\u00F3n y verificaci\u00F3n de contratos existentes.\r\n\r\n## Seguridad\r\n- Usuarios y asignaci\u00F3n de roles.\r\n- Permisos por rol para controlar qu\u00E9 puede ver y hacer cada usuario.\r\n\r\n## Inventario\r\n- Precios del cat\u00E1logo de veh\u00EDculos.\r\n- Conteos f\u00EDsicos de unidades con su detalle.\r\n"
+    "notes": "## Versi\u00F3n de prueba\r\n- Esta versi\u00F3n es para hacer pruebas de migraci\u00F3n de contratos. No es la versi\u00F3n definitiva para trabajar.\r\n\r\n## Novedades\r\n- Inventario tiene pantallas nuevas: Unidades, Movimientos, Cat\u00E1logo, Conduces, Alertas de inventario, Conciliaciones y Diferencias de inventario.\r\n- Compras tiene la pantalla Suplidores.\r\n- Configuraci\u00F3n permite manejar la compa\u00F1\u00EDa, las sucursales con sus usuarios y sus reglas de financiamiento, los almacenes, el transporte y las marcas y modelos de motocicletas.\r\n- Cada usuario puede modificar su perfil, poner su foto y cambiar su clave.\r\n\r\n## Mejoras\r\n- El ERP avisa cuando se pierde la conexi\u00F3n a internet.\r\n- El tema claro u oscuro se cambia con un bot\u00F3n en la barra."
+  },
+  "setup": {
+    "version": "1.3.0",
+    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.3.0/AMC.Setup.exe",
+    "sha256": "90937c8b5b91f78aa986957961106a77ed643b630b5e2009b998ef24c61650e2",
+    "size": 64911081,
+    "entryPoint": "AMC.Setup.exe",
+    "sourceId": "11.0.101-d5380906e3c2-8fd4056e493b"
   }
 }
