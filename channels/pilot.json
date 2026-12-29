@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "product": "AMC_ERP",
   "channel": "pilot",
-  "publishedAt": "2026-12-29T08:59:09.9825579-04:00",
+  "publishedAt": "2026-12-29T11:44:57.7891198-04:00",
   "app": {
-    "version": "1.4.0",
-    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.4.0/amc-erp-1.4.0.zip",
-    "sha256": "17c4153a7cff81a277ea684805ec5874dafe75ccf9e5d8d811f3546ebaa7dc4c",
-    "size": 109623558,
+    "version": "1.5.0",
+    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.5.0/amc-erp-1.5.0.zip",
+    "sha256": "f1a8e078322cc2dffb1bbe1af7784af04eb7cbead35bcfcf1401d4e4cf37df93",
+    "size": 109778873,
     "entryPoint": "AMartinezTech.ERP.Admin.Presentation.exe",
-    "notes": "## Versi\u00F3n de prueba\r\n- Esta versi\u00F3n es para el piloto, con la cuenta nueva. No es la versi\u00F3n definitiva para trabajar.\r\n\r\n## Novedades\r\n- Compras: ya se puede registrar la factura del suplidor con fotos, PDF o Excel en Facturas de motocicletas.\r\n- Compras: las \u00F3rdenes de compra se arman por grupos, y las motocicletas se reciben y se verifican con fotos desde el celular.\r\n- Compras: el costo se pone aparte en Pendientes de costo. Sin costo, la motocicleta no se puede vender.\r\n- Compras: el contable genera el documento de contado, cr\u00E9dito o consignaci\u00F3n en Compras por contabilizar.\r\n\r\n## Mejoras\r\n- Migraci\u00F3n de contratos: si la motocicleta ya est\u00E1 en el inventario, el contrato usa esa y la marca vendida.\r\n- El instalador y el actualizador muestran el nombre de su empresa.\r\n- El acceso directo ahora lleva las siglas de su empresa, como \u00ABIRM erp\u00BB. El que dec\u00EDa \u00ABAMC ERP\u00BB se quita solo.\r\n- Las \u00F3rdenes de compra anteriores muestran sus grupos."
+    "notes": "## Versi\u00F3n de prueba\r\n- Esta versi\u00F3n es para el piloto, con la cuenta nueva. No es la versi\u00F3n definitiva para trabajar.\r\n\r\n## Novedades\r\n- Traslados: ya se puede pasar un financiamiento de un cliente a otro, con solicitud, aprobaci\u00F3n, cobro del cargo en caja y acto de traslado para firmar.\r\n- Contratos: el men\u00FA de cada contrato trae la opci\u00F3n Trasladar financiamiento.\r\n- Tasas de cambio: la barra de abajo muestra la tasa de cada moneda, despu\u00E9s de la sucursal. Un punto amarillo avisa si la tasa no es de hoy.\r\n- Tasas de cambio: el l\u00E1piz permite poner la tasa del d\u00EDa a Encargado de Sucursal, Administrador, Contador y Auxiliar de Contabilidad.\r\n\r\n## Correcciones\r\n- Roles y permisos: las casillas ya responden al marcarlas."
   },
   "setup": {
-    "version": "1.4.0",
-    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.4.0/AMC.Setup.exe",
+    "version": "1.5.0",
+    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.5.0/AMC.Setup.exe",
     "sha256": "ffc137ddb86000025847312fbf5dc2f68c0f05a994f61253c86b2f5827c97824",
     "size": 64911743,
     "entryPoint": "AMC.Setup.exe",
