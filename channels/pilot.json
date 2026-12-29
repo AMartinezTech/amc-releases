@@ -2,21 +2,21 @@
   "schemaVersion": 1,
   "product": "AMC_ERP",
   "channel": "pilot",
-  "publishedAt": "2026-12-28T17:59:27.0819548-04:00",
+  "publishedAt": "2026-12-29T08:59:09.9825579-04:00",
   "app": {
-    "version": "1.3.1",
-    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.3.1/amc-erp-1.3.1.zip",
-    "sha256": "051d23770e277762499a2b538c8b6b393c404f4a8ae0b4514b9b540537fbda45",
-    "size": 109547215,
+    "version": "1.4.0",
+    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.4.0/amc-erp-1.4.0.zip",
+    "sha256": "17c4153a7cff81a277ea684805ec5874dafe75ccf9e5d8d811f3546ebaa7dc4c",
+    "size": 109623558,
     "entryPoint": "AMartinezTech.ERP.Admin.Presentation.exe",
-    "notes": "## Versi\u00F3n de prueba\r\n- Esta versi\u00F3n es para el piloto de migraci\u00F3n de contratos, con la cuenta nueva. No es la versi\u00F3n definitiva para trabajar.\r\n\r\n## Mejoras\r\n- El inventario, los conduces y las compras de motocicletas trabajan con los datos de la cuenta nueva."
+    "notes": "## Versi\u00F3n de prueba\r\n- Esta versi\u00F3n es para el piloto, con la cuenta nueva. No es la versi\u00F3n definitiva para trabajar.\r\n\r\n## Novedades\r\n- Compras: ya se puede registrar la factura del suplidor con fotos, PDF o Excel en Facturas de motocicletas.\r\n- Compras: las \u00F3rdenes de compra se arman por grupos, y las motocicletas se reciben y se verifican con fotos desde el celular.\r\n- Compras: el costo se pone aparte en Pendientes de costo. Sin costo, la motocicleta no se puede vender.\r\n- Compras: el contable genera el documento de contado, cr\u00E9dito o consignaci\u00F3n en Compras por contabilizar.\r\n\r\n## Mejoras\r\n- Migraci\u00F3n de contratos: si la motocicleta ya est\u00E1 en el inventario, el contrato usa esa y la marca vendida.\r\n- El instalador y el actualizador muestran el nombre de su empresa.\r\n- El acceso directo ahora lleva las siglas de su empresa, como \u00ABIRM erp\u00BB. El que dec\u00EDa \u00ABAMC ERP\u00BB se quita solo.\r\n- Las \u00F3rdenes de compra anteriores muestran sus grupos."
   },
   "setup": {
-    "version": "1.3.1",
-    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.3.1/AMC.Setup.exe",
-    "sha256": "90937c8b5b91f78aa986957961106a77ed643b630b5e2009b998ef24c61650e2",
-    "size": 64911081,
+    "version": "1.4.0",
+    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.4.0/AMC.Setup.exe",
+    "sha256": "ffc137ddb86000025847312fbf5dc2f68c0f05a994f61253c86b2f5827c97824",
+    "size": 64911743,
     "entryPoint": "AMC.Setup.exe",
-    "sourceId": "11.0.101-d5380906e3c2-8fd4056e493b"
+    "sourceId": "11.0.101-41416781af80-22a46d56cb36"
   }
 }
