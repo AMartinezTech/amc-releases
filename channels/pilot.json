@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "product": "AMC_ERP",
   "channel": "pilot",
-  "publishedAt": "2026-12-29T11:44:57.7891198-04:00",
+  "publishedAt": "2026-12-30T12:28:19.1716557-04:00",
   "app": {
-    "version": "1.5.0",
-    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.5.0/amc-erp-1.5.0.zip",
-    "sha256": "f1a8e078322cc2dffb1bbe1af7784af04eb7cbead35bcfcf1401d4e4cf37df93",
-    "size": 109778873,
+    "version": "1.6.0",
+    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.6.0/amc-erp-1.6.0.zip",
+    "sha256": "caf5a459a78c4410421a77f5ccea4d835516b72838fa4fffb2d1183f1a3efb0e",
+    "size": 113980168,
     "entryPoint": "AMartinezTech.ERP.Admin.Presentation.exe",
-    "notes": "## Versi\u00F3n de prueba\r\n- Esta versi\u00F3n es para el piloto, con la cuenta nueva. No es la versi\u00F3n definitiva para trabajar.\r\n\r\n## Novedades\r\n- Traslados: ya se puede pasar un financiamiento de un cliente a otro, con solicitud, aprobaci\u00F3n, cobro del cargo en caja y acto de traslado para firmar.\r\n- Contratos: el men\u00FA de cada contrato trae la opci\u00F3n Trasladar financiamiento.\r\n- Tasas de cambio: la barra de abajo muestra la tasa de cada moneda, despu\u00E9s de la sucursal. Un punto amarillo avisa si la tasa no es de hoy.\r\n- Tasas de cambio: el l\u00E1piz permite poner la tasa del d\u00EDa a Encargado de Sucursal, Administrador, Contador y Auxiliar de Contabilidad.\r\n\r\n## Correcciones\r\n- Roles y permisos: las casillas ya responden al marcarlas."
+    "notes": "## Versi\u00F3n de prueba\r\n- Esta versi\u00F3n es para el piloto, con la cuenta nueva. No es la versi\u00F3n definitiva para trabajar.\r\n\r\n## Novedades\r\n- Pago bancario: ahora lleva la foto del comprobante, y el sistema lee de ella la referencia, el monto y la fecha.\r\n- Pago bancario: el sistema avisa si el pago parece repetido y muestra a contabilidad los dos comprobantes. Para confirmar uno muy parecido hay que escribir el motivo.\r\n- Recibo de cobro: ya se puede cobrar en efectivo en otra moneda. El sistema usa la tasa del d\u00EDa y calcula el monto a aplicar y la devuelta.\r\n- Caja: el cuadre lleva el esperado, el conteo y la diferencia de cada moneda por separado.\r\n- Caja: el cuadre muestra las notas de cr\u00E9dito del turno, sin sumarlas al efectivo.\r\n- Mora: la caja puede solicitar a la central que un pago se cobre con la tasa de mora reducida.\r\n- Notas de cr\u00E9dito: la caja las solicita, la central las autoriza y la caja las emite.\r\n- Notificaciones: la campana, al lado de Configuraci\u00F3n, muestra lo que est\u00E1 pendiente de autorizar o confirmar y avisa cuando llega algo nuevo.\r\n\r\n## Mejoras\r\n- Recibos: se muestran la mora y el pago a cuota, sin separar el inter\u00E9s.\r\n- Recibo impreso: el monto de la cuota sale debajo del n\u00FAmero de contrato, y al final el balance pendiente con sus cuotas, cargos y mora."
   },
   "setup": {
-    "version": "1.5.0",
-    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.5.0/AMC.Setup.exe",
+    "version": "1.6.0",
+    "url": "https://github.com/AMartinezTech/amc-releases/releases/download/v1.6.0/AMC.Setup.exe",
     "sha256": "ffc137ddb86000025847312fbf5dc2f68c0f05a994f61253c86b2f5827c97824",
     "size": 64911743,
     "entryPoint": "AMC.Setup.exe",
